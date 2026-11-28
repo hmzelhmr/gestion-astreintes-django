@@ -1,6 +1,6 @@
 # Gestion d’Astreintes — Django
 
-Python and Django web application for managing on-call schedules, users and access permissions, with a structured approach to application development.
+Application web Django de gestion des utilisateurs et des accès
 
 🔗 Repository GitHub : gestion-astreintes-django
 ## Présentation
