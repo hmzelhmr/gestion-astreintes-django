@@ -1,6 +1,6 @@
 # Gestion d’Astreintes — Django
 
-Application web de gestion des plannings d’astreinte, avec génération automatique de PDF et envoi par email aux collaborateurs.
+Python and Django web application for managing on-call schedules, users and access permissions, with a structured approach to application development.
 
 🔗 Repository GitHub : gestion-astreintes-django
 ## Présentation
